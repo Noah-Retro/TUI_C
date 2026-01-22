@@ -1,0 +1,38 @@
+# C/SQLite build artifacts
+# Binaries
+main
+*.out
+
+# Object and libraries
+*.o
+*.a
+*.so
+
+# Build directories
+build/
+dist/
+
+# Database files
+*.db
+*.sqlite3
+
+# Logs and env
+*.log
+.env
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Node (if present)
+node_modules/
+
+
+test
+test.c
